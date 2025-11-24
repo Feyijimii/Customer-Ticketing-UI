@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ticketr</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar Navigation -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h3 class="logo">Ticketr</h3>
+        </div>
+        <div class="nav-menu">
+          <a href="#" class="active">
+            <span class="material-symbols-outlined"> tune </span>
+            Tickets
+          </a>
+          <a href="#">
+            <span class="material-symbols-outlined"> article </span>
+            Knowledge Base
+          </a>
+          <a href="#">
+            <span class="material-symbols-outlined"> finance </span>
+            Reports
+          </a>
+          <a href="#">
+            <span class="material-symbols-outlined"> settings </span>
+            Settings
+          </a>
+        </div>
+        <div class="sidebar-filters">
+          <h4>Filters</h4>
+          <div class="filter-buttons">
+            <button class="active">All</button>
+            <button>Open</button>
+            <button>Closed</button>
+          </div>
+        </div>
+        <div class="sidebar-footer">
+          <a href="#">
+            <span class="material-symbols-outlined"> logout </span>
+            Log Out
+          </a>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <header>
+          <div class="search-bar">
+            <input type="text" placeholder="Search tickets..." />
+            <span class="material-symbols-outlined"> search </span>
+          </div>
+          <button class="btn-primary">New Ticket</button>
+        </header>
+        <div class="tickets-layout">
+          <section class="tickets-list">
+            <div class="ticket-item active">
+              <div class="ticket-main">
+                <div class="ticket-header">
+                  <h5>Ben Carter</h5>
+                </div>
+                <p class="ticket-subject">Login issue on mobile app</p>
+                <p class="ticket-preview">
+                  Hey, I'm having trouble logging into my account...
+                </p>
+              </div>
+              <div class="ticket-footer">
+                <span class="priority-pill priority-high">High</span>
+                <span class="timestamp">15m ago</span>
+              </div>
+            </div>
+            <div class="ticket-item">
+              <div class="ticket-main">
+                <div class="ticket-header">
+                  <h5>Olivia Rodriguez</h5>
+                </div>
+                <p class="ticket-subject">Question about billing</p>
+                <p class="ticket-preview">
+                  Hi, can you clarify a charge on my recent invoice?
+                </p>
+              </div>
+              <div class="ticket-footer">
+                <span class="priority-pill priority-medium">Medium</span>
+                <span class="timestamp">2h ago</span>
+              </div>
+            </div>
+            <div class="ticket-item">
+              <div class="ticket-main">
+                <div class="ticket-header">
+                  <h5>James Lee</h5>
+                </div>
+                <p class="ticket-subject">Feature request: Dark Mode</p>
+                <p class="ticket-preview">
+                  I would love to see a dark mode option in the...
+                </p>
+              </div>
+              <div class="ticket-footer">
+                <span class="priority-pill priority-low">Low</span>
+                <span class="timestamp">1d ago</span>
+              </div>
+            </div>
+            <div class="ticket-item">
+              <div class="ticket-main">
+                <div class="ticket-header">
+                  <h5>Aisha Khan</h5>
+                </div>
+                <p class="ticket-subject">API integration not working</p>
+                <p class="ticket-preview">
+                  The webhook for the new API endpoint seems to be...
+                </p>
+              </div>
+              <div class="ticket-footer">
+                <span class="priority-pill priority-medium">Medium</span>
+                <span class="timestamp">2d ago</span>
+              </div>
+            </div>
+          </section>
+          <section class="conversation-view">
+            <div class="conversation-header">
+              <h3>Login issue on mobile app</h3>
+              <p>
+                Ticket #4251 •
+                <span class="status-label status-open">Open</span>
+              </p>
+            </div>
+            <div class="conversation-body">
+              <div class="message customer">
+                <img
+                  src="https://placehold.co/100x100/E2E8F0/4A5568?text=BC"
+                  alt="User Avatar"
+                  class="avatar"
+                />
+                <div class="message-content">
+                  <strong>Ben Carter</strong>
+                  <p>
+                    Hey, I'm having trouble logging into my account on the
+                    mobile app. It keeps saying "Invalid Credentials" even
+                    though I'm using the correct password. I've already tried
+                    resetting it. Can you help?
+                  </p>
+                </div>
+              </div>
+              <div class="message agent">
+                <img
+                  src="https://placehold.co/100x100/A7F3D0/14532D?text=SA"
+                  alt="Agent Avatar"
+                  class="avatar"
+                />
+                <div class="message-content">
+                  <strong>Sarah (Support)</strong>
+                  <p>
+                    Hi Ben, I'm sorry to hear you're having trouble. I've just
+                    checked our system and your account looks fine on our end.
+                    Could you please confirm the app version you are using?
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="reply-box">
+              <textarea placeholder="Type your reply here..."></textarea>
+              <button class="btn-primary">Send Reply</button>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
